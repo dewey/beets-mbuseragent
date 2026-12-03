@@ -1,0 +1,21 @@
+[project]
+name = "beets-mbuseragent"
+version = "0.1.0"
+description = "Sets the User-Agent beets sends to the MusicBrainz API"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Philipp Defner" }]
+requires-python = ">=3.10"
+dependencies = ["beets>=2.14"]
+
+[project.urls]
+Repository = "https://github.com/dewey/beets-mbuseragent"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# beetsplug is a namespace package shared with beets and other plugins, so it
+# has no __init__.py.
+[tool.hatch.build.targets.wheel]
+packages = ["beetsplug"]
